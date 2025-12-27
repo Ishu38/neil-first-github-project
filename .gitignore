@@ -285,6 +285,14 @@ FakesAssemblies/
 .ntvs_analysis.dat
 node_modules/
 
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Log files
+logs/*.log
+
 # Visual Studio 6 build log
 *.plg
 
